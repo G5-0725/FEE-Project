@@ -1,0 +1,31 @@
+{
+  "name": "nestlink-community-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm:api:demo\" \"npm:frontend\"",
+    "frontend": "vite",
+    "api:demo": "node backend/server.js",
+    "dev:full": "concurrently \"npm:api:demo\" \"npm:frontend\"",
+    "mysql:api": "node backend/server.mysql.js",
+    "build": "vite build",
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "lucide-react": "^0.468.0",
+    "mysql2": "^3.12.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.1.1",
+    "sql.js": "^1.13.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "vite": "^6.0.7"
+  }
+}
